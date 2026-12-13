@@ -36,6 +36,7 @@
 | [1539-kth-missing-positive-number](https://github.com/SLaxman13/leetcode-solutions/tree/master/1539-kth-missing-positive-number) |
 | [1672-richest-customer-wealth](https://github.com/SLaxman13/leetcode-solutions/tree/master/1672-richest-customer-wealth) |
 | [1732-find-the-highest-altitude](https://github.com/SLaxman13/leetcode-solutions/tree/master/1732-find-the-highest-altitude) |
+| [1752-check-if-array-is-sorted-and-rotated](https://github.com/SLaxman13/leetcode-solutions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/SLaxman13/leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2418-sort-the-people](https://github.com/SLaxman13/leetcode-solutions/tree/master/2418-sort-the-people) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/SLaxman13/leetcode-solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
