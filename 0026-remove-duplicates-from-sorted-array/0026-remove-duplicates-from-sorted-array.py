@@ -1,12 +1,9 @@
 class Solution:
     def removeDuplicates(self, nums: list[int]) -> int:
-        seen = []
-        i = 0
-        while i<len(nums):
-            if nums[i] in seen:
-                nums.pop(i)
-            else:
-                seen.append(nums[i])
-                i+=1
-        return len(nums)
+        slow = 0
+        for fast in range(len(nums)):
+            if nums[slow]!=nums[fast]:
+                slow+=1
+                nums[slow],nums[fast]=nums[fast],nums[slow]
+        return len(nums[:slow+1])
             
